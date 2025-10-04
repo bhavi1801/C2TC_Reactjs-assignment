@@ -1,0 +1,14 @@
+.app-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+}
+
+form > div {
+  margin-bottom: 10px;
+}
+
+.error {
+  color: red;
+  margin-left: 10px;
+}
